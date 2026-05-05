@@ -1,26 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Stopwatch</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stop Watch</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="test.js"></script>
 </head>
+
 <body>
-    <h1>STOPWATCH</h1>
-    <div class="stopwatch">
-        <div class="timerDisplay">00 : 00 : 00</div>
-    </div>
+   <div class="spinner">
+   <div class="container">
 
-    <div class="buttons">
-        <button id="stopBtn" class="btn" style="--clr:rgb(179, 9, 9);">Stop</button>
+        <div class="stopwatch" id="display">00:00:00</div>
+    
+        <div class="buttons">
+            <button class="start" onclick="startStopwatch()">Start</button>
+            <button class="stop" onclick="stopStopwatch()">Stop</button>
+            <button class="reset" onclick="resetStopwatch()">Reset</button>
+            <button class="lap" onclick="recordLap()">Lap</button>
+        </div>
 
-        <button id="startBtn" class="btn" style="--clr:rgb(189, 255, 189);">Start</button>
-
-        <button id="resetBtn" class="btn" style="--clr:rgb(170, 220, 255);">Reset</button>
-    </div>
-
-    <script src="test.js"></script>
+        <div class="laps" id="lapsList"></div>
+    </div></div></div>
 </body>
+
 </html>
